@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammar Bubble &mdash; Privacy Policy</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <img src="assets/icon.png" alt="Grammar Bubble icon">
+  <span class="name">Grammar Bubble</span>
+</header>
+
+<main class="policy">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 27 December 2026</p>
+
+  <p>Grammar Bubble ("the app") is an Android app published by Zynex Creatives. This page explains what the app
+    does with your text and your data.</p>
+
+  <h2>What the app reads</h2>
+  <p>Grammar Bubble works as an Android Accessibility Service. When it's turned on, it reads the content of the
+    text field you are actively typing in, so it can check its grammar. It skips password, number, email and web
+    address fields. It does not read anything outside the field you're typing in, and it does not run in the
+    background reading your screen when you aren't using a text field with it turned on.</p>
+
+  <h2>Where your text goes</h2>
+  <p>The app does not have, and does not send your text to, any server operated by us. Instead:</p>
+  <ul>
+    <li>You choose an AI service (Groq, Google Gemini, OpenAI, Anthropic Claude, OpenRouter, or a custom
+      OpenAI-compatible endpoint) and paste in your own API key for it.</li>
+    <li>When you ask for a grammar check, the text from that field is sent directly from your phone to the AI
+      service you chose, so it can return corrections.</li>
+    <li>We never see, log, or store that text ourselves.</li>
+  </ul>
+  <p>Each AI provider has its own privacy policy and terms governing how it handles text sent to it, and some of
+    them (including the free-tier keys for Google and Groq, and Anthropic's consumer terms) say their API isn't
+    meant for use inside a packaged consumer app. Please read the provider's own terms before you paste in a key.</p>
+
+  <h2>Your API key</h2>
+  <p>Your API key is encrypted on your device using the Android Keystore before it's saved, and stored only in the
+    app's private storage. It is never sent anywhere except as an authorization header on requests to the AI
+    service you selected. We never see it.</p>
+
+  <h2>What the app does <em>not</em> do</h2>
+  <ul>
+    <li>No analytics, ads, or crash-reporting SDKs are included in the app.</li>
+    <li>No account, sign-up, or personal information is collected by us.</li>
+    <li>No data is sold or shared with anyone other than the AI service you chose, for the purpose of checking
+      your text.</li>
+  </ul>
+
+  <h2>Why the app needs Accessibility Service access</h2>
+  <p>Android only lets a native accessibility service read and change the text of fields in other apps. That
+    permission is what lets the bubble see what you're typing and write a correction back into the same field. It
+    is used solely to show the bubble and apply the corrections you ask for.</p>
+
+  <h2>Children</h2>
+  <p>Grammar Bubble is not directed at children and is not knowingly used to collect information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the date at the top of this page will be updated.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be raised on this repository's
+    <a href="https://github.com/apsaraaruna/grammar-bubble/issues">Issues page</a>.</p>
+</main>
+
+<footer>
+  <span>Grammar Bubble</span>
+  <span><a href="index.html">Home</a></span>
+</footer>
+
+</body>
+</html>

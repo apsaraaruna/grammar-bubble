@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammar Bubble</title>
+<meta name="description" content="A floating bubble for Android that checks the text you're typing in any app and writes the correction back.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <img src="assets/icon.png" alt="Grammar Bubble icon">
+  <span class="name">Grammar Bubble</span>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>A grammar check that floats above whatever you're typing</h1>
+    <p class="tagline">Grammar Bubble is an Android accessibility service that watches the text field you're
+      currently typing in, checks it with an AI model, and shows a bubble with the fix &mdash; in any app, not just
+      this one.</p>
+    <div class="badges">
+      <span class="badge">Android</span>
+      <span class="badge">Bring your own AI key</span>
+      <span class="badge">No ads, no tracking</span>
+    </div>
+  </div>
+
+  <section>
+    <h2>See it in action</h2>
+    <div class="shots">
+      <img src="assets/screenshot-overview.png" alt="Grammar Bubble settings screen, showing the bubble turned on">
+      <img src="assets/screenshot-correction.png" alt="The bubble's correction card showing four grammar fixes">
+      <img src="assets/screenshot-fixed.png" alt="Text after the fix has been applied, with an Undo option">
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <p>Type in any app. A small bubble appears above the keyboard once you pause.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <p>Tap the bubble to see each mistake and its fix, side by side.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <p>Tap <strong>Fix it</strong> to apply every correction at once &mdash; with Undo if you change your mind.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>When to fix</h2>
+    <div class="modes">
+      <div class="mode">
+        <h3>Suggest while I type</h3>
+        <p>Checks when you pause. Tap the bubble to see the corrections.</p>
+      </div>
+      <div class="mode">
+        <h3>Fix automatically</h3>
+        <p>Checks when you pause and corrects the text right away, with Undo.</p>
+      </div>
+      <div class="mode">
+        <h3>Only when I tap</h3>
+        <p>Tap the bubble to fix the text. Uses the least of your AI limit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Bring your own AI key</h2>
+    <p>Grammar Bubble doesn't run a server of its own. You paste in a key for the AI service you want to use, and
+      the app talks to that service directly from your phone.</p>
+    <div class="providers">
+      <span>Groq (free key)</span>
+      <span>Google Gemini (free key)</span>
+      <span>OpenAI</span>
+      <span>Anthropic Claude</span>
+      <span>OpenRouter</span>
+      <span>Custom endpoint</span>
+    </div>
+    <p class="callout" style="margin-top:18px;">Your key is encrypted on-device with the Android Keystore and is
+      only ever sent, as an authorization header, to the AI service you picked. See the
+      <a href="privacy.html">privacy policy</a> for details.</p>
+  </section>
+
+  <section>
+    <h2>Questions or feedback</h2>
+    <p>Open an issue on this repository's <a href="https://github.com/apsaraaruna/grammar-bubble/issues">Issues
+      page</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <span>Grammar Bubble</span>
+  <span><a href="privacy.html">Privacy Policy</a></span>
+</footer>
+
+</body>
+</html>
